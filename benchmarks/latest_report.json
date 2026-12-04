@@ -1,0 +1,25 @@
+{
+  "seed": 27027,
+  "num_files": 30,
+  "mock_embeddings": true,
+  "provider": "MockEmbeddingEngine",
+  "indexing": {
+    "indexed_files": 30,
+    "total_chunks": 45,
+    "duration_seconds": 0.128628042,
+    "files_per_second": 233.23063566496643,
+    "chunks_per_second": 349.84595349744967,
+    "rss_baseline_mb": 206.913536,
+    "rss_peak_mb": 249.921536,
+    "tracemalloc_peak_mb": 1.086573
+  },
+  "retrieval": {
+    "warmup_queries": 10,
+    "measured_queries": 30,
+    "p50_ms": 2.7531455,
+    "p95_ms": 2.92708125,
+    "p99_ms": 2.96125375,
+    "target_ms": 50.0,
+    "status": "PASS"
+  }
+}
